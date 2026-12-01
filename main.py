@@ -14,17 +14,17 @@ the language itself, not at the people who write it.
 
 import os
 
-# 120 characters: inside the 1-160 gate, no trailing newline.
+# 96 characters: inside the 1-160 gate, no trailing newline.
 ENTRY = (
-    "TypeScript: JavaScript with a hall monitor — it won't stop the "
-    "bugs, but it will write you a very stern note about them."
+    "JavaScript: `typeof null` is 'object', `NaN !== NaN`, and "
+    "somehow I'm the one who needs therapy."
 )
 
-# Runner-up: the borrow-checker joke is the oldest Rust joke there
-# is, so it loses on freshness whatever its laugh.
+# Runner-up: one clean metaphor, one punch ("paperwork") — but a
+# single note against the winner's three-beat escalation.
 ALTERNATES = [
-    "Rust's compiler rejected my code, my pull request, and — I'm "
-    "fairly sure — my personality. Ten out of ten.",
+    "TypeScript: JavaScript after reading the terms and conditions "
+    "— same bugs, now with paperwork.",
 ]
 
 
